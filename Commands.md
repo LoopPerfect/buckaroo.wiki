@@ -1,6 +1,4 @@
-# Commands
-
-## Init
+# Init
 
 ```bash=
 $ buckaroo init
@@ -8,7 +6,7 @@ $ buckaroo init
 
 Create a Buckaroo manifest in the current working directory.
 
-## Resolve
+# Resolve
 
 ```bash=
 $ buckaroo resolve
@@ -22,7 +20,7 @@ To resolve with an upgrading strategy:
 $ buckaroo resolve --upgrade
 ```
 
-## Install
+# Install
 
 ```bash=
 $ buckaroo install
@@ -30,7 +28,7 @@ $ buckaroo install
 
 Installs the packages as described in the current lock-file.
 
-## Add
+# Add
 
 ```bash
 $ buckaroo add <package>[@<version>]...
@@ -46,7 +44,7 @@ For example:
 $ buckaroo add github.com/buckaroo-pm/boost-spirit
 ```
 
-## Upgrade
+# Upgrade
 
 ```bash
 $ buckaroo upgrade [ <package> ]
@@ -56,7 +54,7 @@ Upgrades the given package(s) to the highest version that meets the constraints 
 
 If no packages are specified, then all packages are upgraded.
 
-## Remove
+# Remove
 
 ```bash
 $ buckaroo remove <package>...
@@ -66,7 +64,7 @@ Removes an existing package from the manifest and updates the lock-file.
 
 If no satisfactory resolution can be found then nothing is changed.
 
-## Version
+# Version
 
 ```bash
 $ buckaroo version
