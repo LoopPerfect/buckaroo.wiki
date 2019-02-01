@@ -82,5 +82,5 @@ This can also be done directly using PowerShell:
 
 ```
 wget https://github.com/njlr/buck-warp/releases/download/v0.3.0/buck-2019.01.10.01-windows.exe >buck.exe
-./buck.exe --version
+./buck.exe version
 ```
