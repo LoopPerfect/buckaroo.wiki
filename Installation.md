@@ -31,6 +31,15 @@ wget https://github.com/LoopPerfect/buckaroo/releases/download/v2.0.0/buckaroo-w
 ./buckaroo.exe
 ```
 
+### Telemetry
+
+Buckaroo contains telemetry so that we know how many users we have for each platform. We generate a random UUID on first launch, and no personal information is sent. Please refer to the [source-code](https://github.com/LoopPerfect/buckaroo/blob/master/buckaroo/Telemetry.fs) or open an issue if you are unsure. 
+
+To _completely_ disable this, just set the `BUCKAROO_TELEMETRY_OPT_OUT` environment variable to any value: 
+
+```bash
+export BUCKAROO_TELEMETRY_OPT_OUT=1
+```
 
 # Buck
 
