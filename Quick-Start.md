@@ -1,5 +1,3 @@
-# Quick Start
-
  1. Install Buckaroo and Buck
  2. Run `$ buckaroo quickstart`
  3. Run the generated app:
@@ -40,7 +38,7 @@ int main() {
 ```
 
 
-## 🚨 WARNING 
+**🚨 WARNING**
 
 If your C++ compiler does not default to C++ 14, then you will need to add this to your `.buckconfig` file: 
 
