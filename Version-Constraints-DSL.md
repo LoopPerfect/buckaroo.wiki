@@ -1,5 +1,3 @@
-# Version Constraints DSL
-
 When adding a dependency on a package, you must specify a constraint on the version. Since Buckaroo can work directly on Git, this is a little different to other package managers: 
 
  * `v1`, `1`, `1.0.0`, `1.0.0` take only semantic version `1.0.0`
