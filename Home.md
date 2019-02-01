@@ -7,6 +7,7 @@
  * [[Installation|installation]]
  * [[Quick Start|quick-start]]
  * [[Commands|commands]]
+ * [[FAQ|faq]]
  * [[Official Packages|official-packages]]
  * [[Creating a Package|creating-a-package]]
  * [[To .gitignore or not to .gitignore?|.gitignore]]
