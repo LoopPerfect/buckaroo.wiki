@@ -20,6 +20,18 @@ $ chmod +x ./buckaroo
 $ ./buckaroo
 ```
 
+### Windows
+
+Download [buckaroo.exe](https://github.com/LoopPerfect/buckaroo/releases/download/v2.0.0/buckaroo-windows.exe) from the [release page](https://github.com/LoopPerfect/buckaroo/releases/v2.0.0)
+
+This can also be done directly using PowerShell:
+
+```
+wget https://github.com/LoopPerfect/buckaroo/releases/download/v2.0.0/buckaroo-windows.exe >buckaroo.exe
+./buckaroo.exe
+```
+
+
 # Buck
 
 Buckaroo uses [Buck](https://buckbuild.com/) as a packaging format and build system, so you will also need to [install that](https://buckbuild.com/setup/getting_started.html). Comprehensive instructions are [provided by Facebook](https://buckbuild.com/setup/getting_started.html). 
@@ -46,4 +58,16 @@ $ ./buck
 $ wget https://github.com/njlr/buck-warp/releases/download/v0.3.0/buck-2019.01.10.01-osx -O buck
 $ chmod +x ./buck
 $ ./buck
+```
+
+### Windows
+
+Download [buck.exe](https://github.com/njlr/buck-warp/releases/download/v0.3.0/buck-2019.01.10.01-windows.exe)
+from the [release page](https://github.com/njlr/buck-warp/releases)
+
+This can also be done directly using PowerShell:
+
+```
+wget https://github.com/njlr/buck-warp/releases/download/v0.3.0/buck-2019.01.10.01-windows.exe >buck.exe
+./buck.exe --version
 ```
