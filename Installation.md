@@ -1,12 +1,10 @@
-# Installation
+# Buckaroo
 
-## Buckaroo
-
-### Portable
+## Portable
 
 Buckaroo is shipped as a self-contained executable, so all you need to do is download the bundle from the [releases page](https://github.com/LoopPerfect/buckaroo/releases).
 
-#### Linux
+### Linux
 
 ```bash
 $ wget https://github.com/LoopPerfect/buckaroo/releases/download/v2.0.0/buckaroo-linux -O buckaroo
@@ -14,7 +12,7 @@ $ chmod +x ./buckaroo
 $ ./buckaroo
 ```
 
-#### macOS
+### macOS
 
 ```bash
 $ wget https://github.com/LoopPerfect/buckaroo/releases/download/v2.0.0/buckaroo-macos -O buckaroo
@@ -22,17 +20,17 @@ $ chmod +x ./buckaroo
 $ ./buckaroo
 ```
 
-## Buck
+# Buck
 
 Buckaroo uses [Buck](https://buckbuild.com/) as a packaging format and build system, so you will also need to [install that](https://buckbuild.com/setup/getting_started.html). Comprehensive instructions are [provided by Facebook](https://buckbuild.com/setup/getting_started.html). 
 
-### Portable
+## Portable
 
 However, the *quickest* way to get up and running with Buck is to use our Warp bundles. 
 
 These are portable applications that you can just download and run! 
 
-#### Linux
+### Linux
 
 ```bash
 # Linux
@@ -41,7 +39,7 @@ $ chmod +x ./buck
 $ ./buck
 ```
 
-#### macOS
+### macOS
 
 ```bash
 # macOS
