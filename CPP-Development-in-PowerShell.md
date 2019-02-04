@@ -1,5 +1,5 @@
-Note: Working inside "Developer Command Prompt for VS 2017" should work out of the box and may be preferred.
-However if you want to use PowerShell, this is page is for you. 
+Note: Working inside "Developer Command Prompt for VS 2017" and MinGW should work out of the box and may be preferred.
+However if you want to use PowerShell and VC++, this is page is for you. 
 
 This is how you configure PowerShell for C++ development so you can use Visual Studio Toolchain.
 We need to export Visual Studio Environment Variables in PowerShell as this is not done by default.
