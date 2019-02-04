@@ -1,5 +1,8 @@
-This is how you configure PowerShell for C++ development so you can use Visual Studio Compiler.
-Visual Studio Environment Variables are not exported in PowerShell by default.
+Note: Working inside "Developer Command Prompt for VS 2017" should work out of the box and may be preferred.
+However if you want to use PowerShell, this is page is for you. 
+
+This is how you configure PowerShell for C++ development so you can use Visual Studio Toolchain.
+We need to export Visual Studio Environment Variables in PowerShell as this is not done by default.
 
 0) Install Visual Studio from https://visualstudio.microsoft.com/ and make sure you've installed VC++
 1) Open PowerShell as administrator and run the following commands:
