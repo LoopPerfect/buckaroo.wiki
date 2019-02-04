@@ -4,12 +4,18 @@
 
 # Contents
 
- * [[Installation|installation]]
- * [[Quick Start|quick-start]]
- * [[Commands|commands]]
- * [[FAQ|faq]]
- * [[Official Packages|official-packages]]
- * [[Creating a Package|creating-a-package]]
- * [[To .gitignore or not to .gitignore?|.gitignore]]
- * [[Buckaroo Macros|buckaroo-macros]]
- * [[Version Constraints DSL|version-constraints-dsl]]
+## Usage
+
+  * [[Installation|installation]]
+  * [[Quick Start|quick-start]]
+  * [[Commands|commands]]
+  * [[Official Packages|official-packages]]
+  * [[Creating a Package|creating-a-package]]
+  * [[To .gitignore or not to .gitignore?|.gitignore]]
+  * [[Buckaroo Macros|buckaroo-macros]]
+  * [[Version Constraints DSL|version-constraints-dsl]]
+
+## Design Philosophy
+
+  * [[FAQ|faq]]
+  * [[Build From Source|build-from-source]]
