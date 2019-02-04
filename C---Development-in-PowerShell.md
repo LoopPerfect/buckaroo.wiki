@@ -1,5 +1,3 @@
-# C++ Development in PowerShell
-
 This is how you configure PowerShell for C++ development so you can use Visual Studio Compiler.
 Visual Studio Environment Variables are not exported in PowerShell by default.
 
