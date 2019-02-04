@@ -23,3 +23,4 @@ cd path/to/project
 buck build :app
 ```
 
+Credits to @shybovycha who shared this instructions [here](https://github.com/facebook/buck/issues/1849)
