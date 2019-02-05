@@ -1,11 +1,11 @@
-Note: Working inside "Developer Command Prompt for VS 2017" and MinGW should work out of the box and may be preferred.
+ > Note: Working inside "Developer Command Prompt for VS 2017" should work out of the box and may be preferred.
 However if you want to use PowerShell and VC++, this is page is for you. 
 
 This is how you configure PowerShell for C++ development so you can use Visual Studio Toolchain.
 We need to export Visual Studio Environment Variables in PowerShell as this is not done by default.
 
-0) Install Visual Studio from https://visualstudio.microsoft.com/ and make sure you've installed VC++
-1) Open PowerShell as administrator and run the following commands:
+ 1. Install Visual Studio from https://visualstudio.microsoft.com/ and make sure you've installed VC++
+ 2. Open PowerShell as administrator and run the following commands:
 
 ```bash
 set-executionpolicy unrestricted
@@ -23,4 +23,4 @@ cd path/to/project
 buck build :app
 ```
 
-Credits to @shybovycha who shared this instructions [here](https://github.com/facebook/buck/issues/1849)
+Credits to @shybovycha who shared this instructions [here](https://github.com/facebook/buck/issues/1849). 
