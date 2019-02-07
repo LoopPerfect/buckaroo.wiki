@@ -18,6 +18,7 @@
 
 ## Buck Tips & Tricks
 
+ * [[CPP Development in PowerShell|cpp-development-in-powershell]]
  * [[Building CMake Projects|building-cmake-projects]]
 
 ## Design Philosophy
