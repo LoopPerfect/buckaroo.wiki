@@ -1,15 +1,30 @@
-(Buck)aroo takes Reproducibility & Cross Compilation very seriously.
-CMake does not guarantee this and does not enforce hermetic builds.
+Buckaroo uses Buck build to allow packages to be easily integrated together. This is possible because Buck takes a declarative approach and abstracts over the linking process. This means that to introduce a non-Buck package into the Buckaroo ecosystem, we must supply rules to Buck that enable it to find its _headers_, _static libraries_ and _shared libraries_. 
 
-A pure Buck build is preferable but if you have an existing CMake build, wrapping it will get you of the ground quickly.
-We have created https://github.com/LoopPerfect/utils.bzl to make this process convenient.
+## Buck and CMake
 
-Note: Many libraries are simple enough to be ported via simple glob patterns like described in [cxx_library](https://buckbuild.com/rule/cxx_library.html).
+When integrating a CMake project, there are three approaches you can take: 
 
-## Wrapping CMake build
+ 1. Call CMake inside of a Buck rule :disappointed: 
+ 2. Call CMake inside of a Buck rule to generate headers (e.g. `config.h`), and port the compilation process to Buck :ok_hand: 
+ 3. Port the build entirely to Buck :crown: 
 
-This defers the whole build to CMake. 
-This is the most pragmatic way to port a CMake project.
+(Buck)aroo takes _reproducibility_ & _cross-compilation_ very seriously, wheras CMake does not guarantee reproducible builds because it is not hermetically sealed.
+
+Therefore, when porting libraries a pure Buck build is preferable. If your build can be described using only glob patterns, [this](https://buckbuild.com/rule/cxx_library.html) will be very straight forward, and is the approach you should take. However, if you have a complex CMake build, wrapping it will get you off the ground quickly.
+
+We have created a [small library of utilities](https://github.com/LoopPerfect/utils.bzl) to make this process more convenient.
+
+## Wrapping a CMake build
+
+It is possible to call CMake from Buck, which defers the whole build process to CMake. This is the most pragmatic way to port a CMake project.
+
+First, download our utilities library into your project folder: 
+
+```bash
+wget https://raw.githubusercontent.com/LoopPerfect/utils.bzl/master/utils.bzl
+```
+
+Now, create a `BUCK` file at the root level: 
 
 ```python
 load('//:utils.bzl', 'cmake', 'extract' , 'extractFolder')
@@ -17,12 +32,12 @@ load('//:utils.bzl', 'cmake', 'extract' , 'extractFolder')
 cmake(
   name = 'cmake',
   prefix = 'dist',
-  targets = ['install'],
+  targets = [ 'install' ],
   srcs = glob([
     'include/**',
     'srcs/**',
-    '*.txt'
-  ])
+    '*.txt',
+  ]),
 )
 
 prebuilt_cxx_library(
@@ -34,32 +49,30 @@ prebuilt_cxx_library(
     extractFolder(':xerces-cmake', 'dist/include')
   ]
 )
- 
 ```
 
-This build will seamlessly integrate your cmake build into the buck build. 
+This will seamlessly integrate your CMake build into the Buck build. 
 
-Buck will cache your build artefacts.
-A caveat of this approach is that Buck will not be able to optimize your build and you won't be able to benefit from buck's parallelization and scheduling strategies.
+You will gain some of the benefits of Buck, such as build artefact caching. However, Buck will not be able to optimize your build and you won't be able to benefit from Buck's parallelization and scheduling strategies. From Buck's perspective, CMake is a black-box! 
 
-Next section demonstrates how you can mitigate the caveats by only using CMake for configuration: 
+In the next section, we demonstrate how you can mitigate the caveats by using CMake only for configuration.  
 
-## Wrapping CMake Configure Step Only
+## Wrapping CMake Configure Only
 
-This is a minimal wrapper over cmakes configure step.
-Many CMake projects have a simple structure and generate a few configuration based files (usually '.in').
-If this is the case for your project, this template could be for you. 
+This is a minimal wrapper over CMake's configure step.
 
-This snipped shows you how to wrap cmake, extract a generated `config.h` and use it in buck.
+Many CMake projects have a simple structure and generate a few configuration based files (usually `.in`), but the rest of the build can be described using only globs. If this is the case for your project, this template could be for you. 
+
+This snippet shows you how to wrap CMake, extract a generated `config.h` and use it in Buck.
 
 ```python
-load('//:utils.bzl', 'cmake')
+load('//:utils.bzl', 'cmake', 'extract')
 
 cmake(
   name = 'config',
   srcs = glob([ # declare all files needed for cmake   
     'src/**', 
-    'CMakeLists.txt'
+    'CMakeLists.txt',
   ]),
 )
 
@@ -67,18 +80,21 @@ cxx_library(
   name = 'foo',
   header_namespace = '',
   exported_headers = subdir_glob([
-    'include', '**/*.h'
+    'include', '**/*.h',
   ]),
-  headers = {'foo/config.h': extract(':cmake', 'include/config.h')},
-  srcs = glob(['src/**/*.c', 'src/**/*.cpp'])
-  visibility = ['PUBLIC']
+  headers = {
+    'foo/config.h': extract(':cmake', 'include/config.h'),
+  },
+  srcs = glob([
+    'src/**/*.c', 
+    'src/**/*.cpp',
+  ]),
+  visibility = [
+    'PUBLIC',
+  ],
 )
- 
 ```
 
-This approach still has a dependency on cmake but you will have all the benefits of a buck build.
+This approach still has a dependency on CMake, but you will have all of the benefits of a Buck build. More specifically, Buck will be able to cache, parallelize and optimize your build. Buck will also perform LTO (if desired) and enable you to choose between static and shared builds based on your needs.
 
-Buck will be able to cache, parallelize and optimize your build.
-Buck will be able to perform LTO (if desired) and choose to make a shared or static builds based on your needs.
-
-You may consider to generate the `config.h` for each target platform and check the `config.h` into your VCS or rewrite the generation in python.
+You may also consider generating the `config.h` for each target platform and checking it into your VCS to remove the dependency on CMake. 
