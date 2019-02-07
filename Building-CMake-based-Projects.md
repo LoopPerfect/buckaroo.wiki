@@ -4,9 +4,11 @@ Buckaroo uses Buck build to allow packages to be easily integrated together. Thi
 
 When integrating a CMake project, there are three approaches you can take: 
 
- 1. Call CMake inside of a Buck rule :disappointed: 
- 2. Call CMake inside of a Buck rule to generate headers (e.g. `config.h`), and port the compilation process to Buck :ok_hand: 
- 3. Port the build entirely to Buck :crown: 
+_(from best to worst)_
+
+ 1. Port the build entirely to Buck :crown: 
+ 2. Call CMake inside of a Buck `genrule` to generate headers (e.g. `config.h`), and port the compilation process to Buck :ok_hand: 
+ 3. Call CMake inside of a Buck `genrule` :disappointed: 
 
 (Buck)aroo takes _reproducibility_ & _cross-compilation_ very seriously, wheras CMake does not guarantee reproducible builds because it is not hermetically sealed.
 
