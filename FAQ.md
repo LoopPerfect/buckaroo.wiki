@@ -52,3 +52,7 @@ Still, we remain hopeful that the standards committee will implement these featu
 
 Nope! _Absolutely not!_ Buckaroo is built using .NET Core AoT compilation to create a native executable that is then bundled into a single portable app. You can just `wget` and go! :sunglasses: 
 
+
+# Does Buck require Java?
+
+*No*. You can download Buck as a [[single-file bundle|installation#portable-1]], in addition to the usual installation options provided by Facebook. 
