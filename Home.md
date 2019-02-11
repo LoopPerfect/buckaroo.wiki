@@ -14,6 +14,7 @@
  * [[To .gitignore or not to .gitignore?|.gitignore]]
  * [[Buckaroo Macros|buckaroo-macros]]
  * [[Version Constraints DSL|version-constraints-dsl]]
+ * [[Executable Packages|executable-packages]]
  * [[Environment Variables|environment-variables]]
 
 ## Buck Tips & Tricks
