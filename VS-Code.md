@@ -8,7 +8,7 @@ Make sure you install the [C/C++ Extension](https://marketplace.visualstudio.com
 
 The C/C++ Extension works on a `compile_commands.json` file. Buck can generate this for you using the `compilation-database` flavor. 
 
-If you want code completion for an target called `//:app`, then do: 
+If you want code completion for a target called `//:app`, then do: 
 
 ```bash
 buck build //:app#compilation-database --show-output
