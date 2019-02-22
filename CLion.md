@@ -1,4 +1,4 @@
-Buck (and therefore Buckaroo) can integrate with the C/C++ Extension for Visual Studio Code.
+Buck (and therefore Buckaroo) can integrate with [CLion](https://www.jetbrains.com/clion/) via a compilation database.
 
 If you want code completion for an target called `//:app`, then do: 
 
@@ -14,5 +14,4 @@ cat buck-out/gen/__app#compilation-database/compile_commands.json
 
 Then all you need to do is open the `compile_commands.json` file in CLion and you should be good to go.
 
-More information regarding CLions `compile_commands.json` integration can be found here:
-https://www.jetbrains.com/help/clion/compilation-database.html
+More information regarding CLion's `compile_commands.json` integration can be found [in their documentation](https://www.jetbrains.com/help/clion/compilation-database.html).
