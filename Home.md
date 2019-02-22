@@ -20,6 +20,7 @@
 ## IDE Integration
 
  * [[Visual Studio Code|vs-code]]
+ * [[CLion|clion]]
 
 ## Buck Tips & Tricks
 
