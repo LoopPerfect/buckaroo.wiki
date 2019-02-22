@@ -14,4 +14,4 @@ cat buck-out/gen/__app#compilation-database/compile_commands.json
 
 Then all you need to do is open the `compile_commands.json` file in CLion and you should be good to go.
 
-More information regarding CLion's `compile_commands.json` integration can be found [in their documentation](https://www.jetbrains.com/help/clion/compilation-database.html).
+More information regarding CLion's compilation database integration can be found [in their documentation](https://www.jetbrains.com/help/clion/compilation-database.html).
