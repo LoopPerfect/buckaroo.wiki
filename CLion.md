@@ -1,6 +1,6 @@
 Buck (and therefore Buckaroo) can integrate with [CLion](https://www.jetbrains.com/clion/) via a compilation database.
 
-If you want code completion for an target called `//:app`, then do: 
+If you want code completion for a target called `//:app`, then do: 
 
 ```bash
 buck build //:app#compilation-database --show-output
