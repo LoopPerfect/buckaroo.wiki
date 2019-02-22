@@ -17,6 +17,10 @@
  * [[Executable Packages|executable-packages]]
  * [[Environment Variables|environment-variables]]
 
+## IDE Integration
+
+ * [[Visual Studio Code|vs-code]]
+
 ## Buck Tips & Tricks
 
  * [[CPP Development in PowerShell|cpp-development-in-powershell]]
