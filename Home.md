@@ -25,6 +25,7 @@
  * [[YouCompleteMe|youcompleteme]]
  * [[Sourcetrail|sourcetrail]]
  * [[PVS Studio|pvs-studio]]
+ * [[Sublime Text|sublime-text]]
 
 ## Buck Tips & Tricks
 
