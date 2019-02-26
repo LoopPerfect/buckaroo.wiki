@@ -6,8 +6,10 @@ Buck (and therefore Buckaroo) can integrate with PVS Studio via a compilation-da
 
 To generate the compile_commands.json file, use the compilation-database flavor:
 
+```bash
 buck build //:app#compilation-database --out compile_commands.json
 (Replace //:app with the target you wish to inspect)
+```
 
 Now you should be able to use `pvs-studio-analyzer` by using the generated `compile_commands.json`:
 
