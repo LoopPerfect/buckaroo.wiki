@@ -22,6 +22,7 @@
  * [[Visual Studio Code|vs-code]]
  * [[CLion|clion]]
  * [[YouCompleteMe|youcompleteme]]
+ * [[Sourcetrail|sourcetrail]]
 
 ## Buck Tips & Tricks
 
