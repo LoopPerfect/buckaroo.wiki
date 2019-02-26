@@ -24,6 +24,7 @@
  * [[Xcode|xcode]]
  * [[YouCompleteMe|youcompleteme]]
  * [[Sourcetrail|sourcetrail]]
+ * [[PVS Studio|pvs-studio]]
 
 ## Buck Tips & Tricks
 
