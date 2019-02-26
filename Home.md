@@ -21,6 +21,7 @@
 
  * [[Visual Studio Code|vs-code]]
  * [[CLion|clion]]
+ * [[Xcode|xcode]]
  * [[YouCompleteMe|youcompleteme]]
  * [[Sourcetrail|sourcetrail]]
 
