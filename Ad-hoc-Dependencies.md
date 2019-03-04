@@ -16,7 +16,7 @@ git = "git@url/to/git/repo.git"
 
 This `location` entry tells Buckaroo how to fetch versions when it encounters a project called `owner/project`. This also works transitively, so consumers of your package will be able to use `owner/project` too. Therefore, you should try to pick a globally unique name. 
 
-Dependencies are added with the usual syntax, so your final `buckaroo.toml` might look like this: 
+Dependencies are added with the usual TOML syntax, so your final `buckaroo.toml` might look like this: 
 
 ```toml
 [[location]]
