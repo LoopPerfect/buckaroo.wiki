@@ -44,6 +44,8 @@ For example:
 $ buckaroo add github.com/buckaroo-pm/boost-spirit
 ```
 
+If you want to add a dependency directly on Git (not GitHub, GitLab or BitBucket), please see [[ad-hoc dependencies|Ad-hoc-Dependencies]]. 
+
 # Upgrade
 
 ```bash
