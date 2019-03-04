@@ -41,7 +41,7 @@ If no satisfactory resolution can be found then nothing is changed.
 For example: 
 
 ```bash
-$ buckaroo add github.com/buckaroo-pm/boost-spirit
+$ buckaroo add github.com/buckaroo-pm/boost-thread
 ```
 
 If you want to add a dependency directly on Git (not GitHub, GitLab or BitBucket), please see [[ad-hoc dependencies|Ad-hoc-Dependencies]]. 
