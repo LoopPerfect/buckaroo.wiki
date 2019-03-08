@@ -43,6 +43,6 @@ Please check the timestamp of this post before making any decisions. Things can 
 
 **User Extensions** are where code written in the build-system's DSL can be used to define new target types and toolchains that can manipulate the build graph. This enables the user to add support for custom languages without modifying the build-system itself. This is subtly different to "Reusable Macros". 
 
-**Header Tracking** is a feature for C & C++. It gives you a warning whenever you include a header-file without explicitly declaring a dependency on it. This enforces best practices and module boundaries. 
+**Header Tracking** is a feature for C & C++. It gives you a warning whenever you include a header-file without explicitly declaring a dependency on the target it belongs to. You might find this desirable if you want to enforce module boundaries. 
 
 **Fast iOS / Android Deploy** is a feature where the build-system efficiently deploys a build of your program by leveraging the mobile toolchain. There is also an optimization opportunity here. For example, Buck's Exopackage will hot-reload a running Android app to accelerate development. 
