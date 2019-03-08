@@ -9,11 +9,11 @@ Please check the timestamp of this post before making any decisions. Things can 
 
 |                           | CMake        | Meson      | Bazel                     | Buck
 | ---                       | ---          | ---        | ---                       | ---
-| Backing                   | Kitware      | GNOME      | Google                    | Facebook
+| Backing                   | Kitware      | Meson      | Google                    | Facebook
 | License                   | BSD-3-Clause | Apache-2.0 | Apache-2.0                | Apache-2.0
 | DSL                       | CMake Script | Python     | Python (Starlark variant) | Python (Starlark variant)
 | Runtime Dependency        | None         | Python     | None                      | Python
-| Glob Support              | Error prone  | No         | Yes                       | Yes
+| Glob Support              | Yes          | No         | Yes                       | Yes
 | Config Management         | No           | No         | Yes                       | Yes
 | Sandboxed Execution       | No           | No         | Yes                       | Experimental
 | Reproducible              | No           | Yes        | Yes                       | Yes
@@ -35,6 +35,8 @@ Please check the timestamp of this post before making any decisions. Things can 
 
 **Sandboxed Execution** is where the build is run inside of a sealed environment so that it cannot access files and programs that are not explicitly declared as dependencies. This prevents dependencies from leaking into a project over time. It is also required for reproducible builds, remote artefact caching and remote build execution.  This also enables greater parallelization of the build. 
 
+**Backing** is a bit of a loose concept, but roughly speaking it refers to who contributes significant code, owns the main source-control and manages releases. Remember that most build-systems are a community effort. 
+
 **Remote Caching** is where build artefacts (e.g. object files) are shared between projects and even across a network. This can dramatically improve build times, particularly as a team scales. SCCache is a more limited form of caching since it only works for C++. 
 
 **Remote Execution** is where the build is executed on a different machine to the user's, freeing up memory and CPU on the workstation. This is only possible with cross-compilation, well-defined toolchains and sandboxed build steps. 
@@ -46,3 +48,7 @@ Please check the timestamp of this post before making any decisions. Things can 
 **Header Tracking** is a feature for C & C++. It gives you a warning whenever you include a header-file without explicitly declaring a dependency on the target it belongs to. You might find this desirable if you want to enforce module boundaries. 
 
 **Fast iOS / Android Deploy** is a feature where the build-system efficiently deploys a build of your program by leveraging the mobile toolchain. There is also an optimization opportunity here. For example, Buck's Exopackage will hot-reload a running Android app to accelerate development. 
+
+## Notes
+
+ 1. CMake glob support that does not require a re-configure to pick up new files was [added at the end of 2018](https://gitlab.kitware.com/cmake/cmake/merge_requests/1767). However, the user must be careful to specify the `CONFIGURE_DEPENDS` flag, or it will not execute the glob during the build. 
