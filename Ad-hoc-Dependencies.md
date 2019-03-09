@@ -10,7 +10,7 @@ First, you must choose a name of the form `owner/project`, then add a `location`
 
 ```toml
 [[location]]
-name = "owner/project"
+package = "owner/project"
 git = "git@url/to/git/repo.git"
 ```
 
@@ -20,7 +20,7 @@ Dependencies are added with the usual TOML syntax, so your final `buckaroo.toml`
 
 ```toml
 [[location]]
-name = "owner/project"
+package = "owner/project"
 git = "git@url/to/git/repo.git"
 
 [[dependency]]
