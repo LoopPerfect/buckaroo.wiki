@@ -7,27 +7,27 @@ We have only considered build systems that support Linux, macOS and Windows (not
 Please check the timestamp of this post before making any decisions. Things can change! 
 
 
-|                           | CMake        | Meson      | Bazel                     | Buck
-| ---                       | ---          | ---        | ---                       | ---
-| Backing                   | Kitware      | Meson      | Google                    | Facebook
-| License                   | BSD-3-Clause | Apache-2.0 | Apache-2.0                | Apache-2.0
-| DSL                       | CMake Script | Python     | Python (Starlark variant) | Python (Starlark variant)
-| Runtime Dependency        | None         | Python     | None                      | Python
-| Glob Support              | Yes          | No         | Yes                       | Yes
-| Config Management         | No           | No         | Yes                       | Yes
-| Sandboxed Execution       | No           | No         | Yes                       | Experimental
-| Reproducible              | No           | Yes        | Yes                       | Yes
-| Rust                      | Yes          | Yes        | Yes                       | Yes
-| Java                      | No           | Yes        | Yes                       | Yes
-| Python                    | No           | No         | Yes                       | Yes
-| JavaScript                | No           | No         | Yes                       | Yes
-| Remote Caching            | No           | No         | Yes                       | Yes
-| Remote Execution          | No           | No         | Yes                       | No
-| Reusuable Macros          | Yes          | Yes        | Yes                       | Yes
-| User Extensions           | No           | No         | Yes                       | No
-| Header Tracking           | No           | No         | Yes                       | Yes
-| Fast Android Deploy       | No           | No         | Yes                       | Yes
-| Fast iOS Deploy           | No           | No         | Yes                       | Yes
+|                           | CMake        | Meson                 | Bazel                     | Buck
+| ---                       | ---          | ---                   | ---                       | ---
+| Backing                   | Kitware      | Meson                 | Google                    | Facebook
+| License                   | BSD-3-Clause | Apache-2.0            | Apache-2.0                | Apache-2.0
+| DSL                       | CMake Script | Custom (Pythonesque)  | Python (Starlark variant) | Python (Starlark variant)
+| Runtime Dependency        | None         | Python                | None                      | Python
+| Glob Support              | Yes          | No                    | Yes                       | Yes
+| Config Management         | No           | No                    | Yes                       | Yes
+| Sandboxed Execution       | No           | No                    | Yes                       | Experimental
+| Reproducible              | No           | Yes                   | Yes                       | Yes
+| Rust                      | Yes          | Yes                   | Yes                       | Yes
+| Java                      | No           | Yes                   | Yes                       | Yes
+| Python                    | No           | No                    | Yes                       | Yes
+| JavaScript                | No           | No                    | Yes                       | Yes
+| Remote Caching            | No           | No                    | Yes                       | Yes
+| Remote Execution          | No           | No                    | Yes                       | No
+| Reusuable Macros          | Yes          | Yes                   | Yes                       | Yes
+| User Extensions           | No           | No                    | Yes                       | No
+| Header Tracking           | No           | No                    | Yes                       | Yes
+| Fast Android Deploy       | No           | No                    | Yes                       | Yes
+| Fast iOS Deploy           | No           | No                    | Yes                       | Yes
 
 ## Features Explained
 
