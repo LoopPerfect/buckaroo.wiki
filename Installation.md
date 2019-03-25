@@ -1,10 +1,10 @@
 # Buckaroo
 
-## Portable
+You can find self-contained executables on the [releases page](https://github.com/LoopPerfect/buckaroo/releases).
 
-Buckaroo is shipped as a self-contained executable, so all you need to do is download the bundle from the [releases page](https://github.com/LoopPerfect/buckaroo/releases).
+## Linux
 
-### Linux
+Portable: 
 
 ```bash
 $ wget https://github.com/LoopPerfect/buckaroo/releases/download/v2.2.0/buckaroo-linux -O buckaroo
@@ -12,7 +12,13 @@ $ chmod +x ./buckaroo
 $ ./buckaroo
 ```
 
-### macOS
+With Linuxbrew:
+
+```bash
+$ brew install loopperfect/lp/buckaroo
+```
+
+## macOS
 
 With Homebrew:
 
@@ -28,7 +34,7 @@ $ chmod +x ./buckaroo
 $ ./buckaroo
 ```
 
-### Windows
+## Windows
 
 Download [buckaroo.exe](https://github.com/LoopPerfect/buckaroo/releases/download/v2.2.0/buckaroo-windows.exe) from the [release page](https://github.com/LoopPerfect/buckaroo/releases/v2.2.0).
 
@@ -57,7 +63,6 @@ You can install Buck in a number of ways, so here is an overview of the options 
    - Portable (maintained by us, see below)
  * Windows 
    - Chocolatey (use [this Choco package](https://chocolatey.org/packages/buck))
-   - Portable (maintained by us, see below)
 
 Comprehensive instructions are [provided by Facebook](https://buckbuild.com/setup/getting_started.html). 
 
