@@ -36,6 +36,12 @@ $ ./buckaroo
 
 ## Windows
 
+Use the [Chocolatey package](https://chocolatey.org/packages/buckaroo): 
+
+```bash
+choco install buckaroo
+```
+
 Download [buckaroo.exe](https://github.com/LoopPerfect/buckaroo/releases/download/v2.2.0/buckaroo-windows.exe) from the [release page](https://github.com/LoopPerfect/buckaroo/releases/v2.2.0).
 
 ### Telemetry
@@ -62,7 +68,7 @@ You can install Buck in a number of ways, so here is an overview of the options 
    - Homebrew (use [this tap](https://github.com/facebook/homebrew-fb))
    - Portable (maintained by us, see below)
  * Windows 
-   - Chocolatey (use [this Choco package](https://chocolatey.org/packages/buck))
+   - Chocolatey (use [this Chocolatey package](https://chocolatey.org/packages/buck))
 
 Comprehensive instructions are [provided by Facebook](https://buckbuild.com/setup/getting_started.html). 
 
