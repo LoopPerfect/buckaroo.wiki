@@ -13,4 +13,4 @@ Now, you can install your package as follows:
 $ buckaroo add github.com/<org>/<project>@branch=master
 ```
 
-You can also look at our [demo package](github.com/buckaroo-pm/hello) or the many [official packages](https://github.com/buckaroo-pm).
+You can also look at our [demo package](https://github.com/buckaroo-pm/hello) or the many [official packages](https://github.com/buckaroo-pm).
