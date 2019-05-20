@@ -40,3 +40,4 @@
  * [[Versions and Constraints|Versions-and-Constraints]]
  * [[How to Fetch a Commit|how-to-fetch-a-commit]]
  * [[Understanding the Resolver|understanding-the-resolver]]
+ * [[Pruning the Search Space|Pruning-the-Search-Space]]
