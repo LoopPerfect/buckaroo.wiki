@@ -1,5 +1,7 @@
 # Versions and Constraints
 
+![Version stream](https://raw.githubusercontent.com/LoopPerfect/buckaroo/master/www/VersionStream.svg)
+
 ## Motivating Example
 
 Consider following Dependency Graph:
