@@ -1,5 +1,7 @@
 # Versions and Constraints
 
+In Buckaroo Constraints are filters on commits:
+
 ![Version stream](https://raw.githubusercontent.com/LoopPerfect/buckaroo/master/www/VersionStream.svg)
 
 ## Motivating Example
@@ -59,7 +61,7 @@ This leads to some counter-intuitive results like
 `boost-asio@all(1.67.x 1.68.x branch=develop)` is resolvable because there is a commit on branch *develop* that is tagged as *1.67.0* and *1.68.0*
 
 
-As computing the hash of a project - expecially if you have to fetch the sourcecode first - we use the git commit hash when possible.
+As computing the hash of a project - especially if you have to fetch the source code first - we use the git commit hash when possible.
 
 Given that Buckaroo's manifest is part of the project and the version is fully determined by Git, it is sensible **not** to maintain a version-string inside your project.
 
