@@ -39,3 +39,4 @@
  * [[Git as a Package Registry|git-as-a-package-registry]]
  * [[Versions and Constraints|Versions-and-Constraints]]
  * [[How to Fetch a Commit|how-to-fetch-a-commit]]
+ * [[Understanding the Resolver|understanding-the-resolver]]
