@@ -1,6 +1,6 @@
 # Pruning the Search Space
 
-## Learning through Conflicts - the CDCL aspect of Buckaroo's Resolver
+## Learning through Conflicts - the [CDCL](https://en.wikipedia.org/wiki/Conflict-driven_clause_learning) aspect of Buckaroo's Resolver
 
 Conflicts in the resolution process are a learning opportunity. By leveraging information from failed paths, we can prune the search space. 
 
