@@ -15,6 +15,7 @@
  * [[Buckaroo Macros|buckaroo-macros]]
  * [[Version Constraints DSL|version-constraints-dsl]]
  * [[Executable Packages|executable-packages]]
+ * [[Overrides|overrides]]
  * [[Environment Variables|environment-variables]]
 
 ## IDE Integration
